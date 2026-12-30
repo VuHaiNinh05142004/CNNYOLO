@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "CNNYOLO: Fabric Defect Detection Experiments"
+message: "If this repository helps your work, please cite it."
+type: software
+authors:
+  - family-names: "Ninh"
+    given-names: "Vu Hai"
+    affiliation: "Industrial University of Ho Chi Minh City"
+version: 0.1.0
+date-released: 2026-12-30
+repository-code: "https://github.com/<your-account>/<your-repository>"
+license: MIT

@@ -1,0 +1,37 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and large training artefacts
+data/*
+!data/.gitkeep
+artifacts/
+runs/
+results/raw/
+results/checkpoints/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+*.zip
+
+# Credentials and local settings
+.env
+kaggle.json
+.kaggle/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

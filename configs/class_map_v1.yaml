@@ -1,0 +1,33 @@
+# Raw class name (lower-case, '_' and '-' -> space) -> common class.
+# Values: hole | stain | yarn_missing | needle_mark | background | drop_image | ignore_object | REVIEW
+#   background    : image (or classification folder) is defect-free
+#   drop_image    : remove the whole image (it contains a defect we cannot map)
+#   ignore_object : delete only this box (e.g. a 'good' box) - never use for real defects
+#   REVIEW        : must be decided by the team; 01 stops while any REVIEW/unmapped name remains
+# 01 prints every raw name it finds per source. Add the missing ones here or in CLASS_MAP_OVERRIDES.
+default:
+  hole: hole
+  holes: hole
+  stain: stain
+  stains: stain
+  missing yarn: yarn_missing
+  needle mark: needle_mark
+  needle marks: needle_mark
+  good: background
+  normal: background
+  defect free: background
+  defectfree: background
+  no defect: background
+  nodefect: background
+  non defective: background
+  free: background
+  ok: background
+per_source:
+  tilda:
+    thread defect: REVIEW        # -> yarn_missing only if images show missing/broken yarn
+    thread error: REVIEW
+    cut: drop_image
+    foreign object: drop_image
+    wrinkle: drop_image
+  zju:
+    defect: drop_image           # ZJU-Leaper boxes without defect type cannot be mapped to 4 classes

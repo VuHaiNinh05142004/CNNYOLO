@@ -1,0 +1,14 @@
+# aug_v1 - augmentation used by every model (plan section 6.2). Train split only.
+fliplr: 0.5
+flipud: 0.5
+degrees: 0.0        # rotation inflates boxes of thin defects (no polygons after conversion)
+translate: 0.1
+scale: 0.3
+shear: 0.0
+perspective: 0.0
+hsv_h: 0.0          # keep stain colour
+hsv_s: 0.3
+hsv_v: 0.3
+mosaic: 1.0
+mixup: 0.0
+copy_paste: 0.0     # needs segment labels

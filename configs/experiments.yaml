@@ -1,0 +1,52 @@
+# Named runs. New experiments should be added here instead of duplicating a notebook.
+experiments:
+  yolo11n_main:
+    model: YOLO11n
+    seed: 42
+    init: pretrained
+    data_version: v1
+    mode: full
+    batch_ladder: [32, 16, 8, 4]
+    notes: Canonical YOLO11n baseline on the frozen v1 dataset.
+  dac_yolo_main:
+    model: DAC-YOLO
+    seed: 42
+    init: pretrained
+    data_version: v1
+    mode: full
+    batch_ladder: [32, 16, 8, 4]
+    notes: ADown + C2fCIB + CGDF surgery on YOLO11n.
+  fd_yolo_main:
+    model: FD-YOLO-reimpl
+    seed: 42
+    init: pretrained
+    data_version: v1
+    mode: full
+    n_gpu: 2
+    batch_ladder: [32]
+    notes: Paper-guided reimplementation; channels_last is disabled by design.
+  dtm_yolo_main:
+    model: DTM-YOLO-reimpl
+    seed: 42
+    init: pretrained
+    data_version: v1
+    mode: full
+    n_gpu: 2
+    batch_ladder: [32]
+    notes: Paper-guided reimplementation; channels_last is disabled by design.
+  yolo11n_second:
+    model: YOLO11n
+    seed: 42
+    init: pretrained
+    data_version: second
+    mode: full
+    batch_ladder: [32, 16, 8, 4]
+    notes: Secondary FabricSpotDefect protocol.
+  dac_yolo_second:
+    model: DAC-YOLO
+    seed: 42
+    init: pretrained
+    data_version: second
+    mode: full
+    batch_ladder: [32, 16, 8, 4]
+    notes: DAC-YOLO retrained on the secondary protocol.

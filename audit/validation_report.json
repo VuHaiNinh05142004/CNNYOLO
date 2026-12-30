@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-30",
+  "repository_compile": "PASS",
+  "configuration_profiles": "PASS",
+  "registry_check": {
+    "status": "PASS",
+    "local_ultralytics": "8.4.218",
+    "registries": {
+      "YOLO11n": "baseline",
+      "DAC-YOLO": "dac",
+      "FD-YOLO-reimpl": "paper",
+      "DTM-YOLO-reimpl": "paper"
+    }
+  },
+  "dac_cpu_module_smoke": {
+    "status": "PASS",
+    "variant": "DAC",
+    "imgsz": 64,
+    "params_yolo11n": 2590620,
+    "params_variant": 2019968,
+    "params_change_pct": -22.03,
+    "grads_finite": true,
+    "all_outputs_match": true
+  },
+  "paper_module_smoke": {
+    "status": "PASS",
+    "modules": ["MSDR", "SSFF", "CPAM", "TSAM", "DSConv"]
+  },
+  "paper_graph_build": {
+    "status": "PASS",
+    "FD": {"layers": 62, "surgery_changes": 26},
+    "DTM": {"layers": 44, "surgery_changes": 11}
+  },
+  "full_training_smoke": {
+    "status": "NOT_RUN",
+    "reason": "No prepared dataset or local T4 training environment in the source workspace."
+  },
+  "checkpoint_reload": {
+    "status": "NOT_RUN",
+    "reason": "No checkpoint files were present under DL2026."
+  },
+  "interpretation": "All local structural checks pass; final GPU smoke, checkpoint reload and metric reproduction remain Kaggle tasks."
+}

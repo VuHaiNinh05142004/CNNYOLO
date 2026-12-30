@@ -1,0 +1,21 @@
+model,variant,status,source_status,seed,init,data_version,dataset,split,test_images,test_instances,ultralytics,run_id,P,R,mAP50,mAP5095,params_M,gflops,fps_inference,fps_end2end,loss_warning,protocol_warning,source_notebook
+YOLO11n,baseline,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1247-6cf0,72.2,64.0,66.6,36.2,2.598,6.44,116,89.82,,,09-evaluate-compare (4).ipynb
+A-YOLO,A,WARNING_LOSS_LOG,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1530-4045,79.6,67.2,72.4,38.4,2.100,5.18,106,84.20,"val/box_loss and val/cls_loss: 1 bad value each",,,09-evaluate-compare (4).ipynb
+D-YOLO,D,WARNING_LOSS_LOG,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1610-3544,60.1,57.4,60.0,31.0,2.443,6.12,121,92.18,"val/box_loss and val/cls_loss: 1 bad value each",,,09-evaluate-compare (4).ipynb
+C-YOLO,C,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.216,20261120-1535-9ee6,71.1,61.3,65.9,33.3,2.634,6.38,102,80.26,,ultralytics=8.4.216,09-evaluate-compare (4).ipynb
+DA-YOLO,DA,WARNING_LOSS_LOG,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1701-c295,66.0,60.3,65.0,31.3,1.960,4.92,109,85.53,"val/box_loss and val/cls_loss: 1 bad value each",,,09-evaluate-compare (4).ipynb
+DC-YOLO,DC,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1630-3f0d,72.2,59.9,63.0,31.1,2.494,6.12,104,81.71,,,09-evaluate-compare (4).ipynb
+AC-YOLO,AC,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1716-0b24,77.3,66.6,70.6,33.6,2.152,5.19,93,74.70,,,09-evaluate-compare (4).ipynb
+DAC-YOLO,DAC,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1320-31f7,61.4,58.8,65.1,33.7,2.011,4.93,95,75.57,,,09-evaluate-compare (4).ipynb
+DAC-YOLO-paper,DAC-paper,WARNING_LOSS_LOG,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261204-0438-74ea,74.4,70.0,71.8,33.3,2.090,5.13,91,73.30,"val/box_loss and val/cls_loss: 1 bad value each",,,09-evaluate-compare (4).ipynb
+FD-YOLO-reimpl,FD,OK,CARD_SHA_VERIFIED,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261229-1352-6134,50.9,34.3,41.0,17.2,2.958,7.86,47,41.22,,,09-evaluate-compare (4).ipynb
+DTM-YOLO-reimpl,DTM,OK,CARD_SHA_VERIFIED,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261229-1518-34fb,75.6,57.8,65.0,28.7,4.270,8.72,20,18.89,,,09-evaluate-compare (4).ipynb
+YOLOv5nu,reference,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1721-f41b,62.6,59.5,60.4,31.2,2.631,7.62,146,103.65,,,09-evaluate-compare (4).ipynb
+YOLOv6n,reference,OK,NOT_APPLICABLE,42,scratch,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1839-9ee6,63.6,55.0,57.9,26.5,4.234,11.70,178,121.84,,,09-evaluate-compare (4).ipynb
+YOLOv8n,reference,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1749-a3cf,67.3,51.1,56.7,27.7,3.133,8.64,159,109.36,,,09-evaluate-compare (4).ipynb
+YOLOv9t,reference,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1926-df21,80.0,66.7,69.3,35.2,2.076,8.13,60,51.77,,,09-evaluate-compare (4).ipynb
+YOLOv10n,reference,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1821-7b2f,66.8,57.1,59.1,29.4,2.281,6.66,127,94.58,,,09-evaluate-compare (4).ipynb
+YOLOv12n,reference,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1903-9221,82.7,61.8,68.9,37.3,2.572,7.37,76,63.36,,,09-evaluate-compare (4).ipynb
+YOLOv8s,reference,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1805-f568,65.5,54.9,57.1,32.0,11.127,28.44,157,110.25,,,09-evaluate-compare (4).ipynb
+YOLO11s,reference,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1749-472b,68.4,55.9,65.0,35.8,9.414,21.43,108,88.46,,,09-evaluate-compare (4).ipynb
+RT-DETR-L,reference,OK,NOT_APPLICABLE,42,pretrained,v1,fabric-defect-v1,test,65,87,8.4.226,20261203-1521-a2ce,83.4,64.1,71.9,41.3,31.992,105.35,25,23.37,,batch=16 vs 32,09-evaluate-compare (4).ipynb

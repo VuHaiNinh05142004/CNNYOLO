@@ -1,0 +1,17 @@
+# Canonical framework observed in the final training/evaluation notebooks.
+ultralytics==8.4.226
+
+# Data, metrics and visualisation.
+numpy>=1.26,<3
+pandas>=2.0,<3
+PyYAML>=6.0,<7
+opencv-python-headless>=4.8,<5
+scipy>=1.11,<2
+scikit-learn>=1.3,<2
+matplotlib>=3.8,<4
+Pillow>=10,<12
+psutil>=5.9,<8
+
+# Install the CUDA/CPU build appropriate for the machine before this file when
+# necessary. The source notebook recorded torch 2.11.0+cu130 on Kaggle T4.
+torch>=2.1

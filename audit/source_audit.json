@@ -1,0 +1,37 @@
+{
+  "audit_date": "2026-12-30",
+  "status": "SOURCE_AUDITED_CHECKPOINTS_NOT_PRESENT",
+  "canonical_package": {
+    "name": "fabric_common",
+    "version": "1.1.0",
+    "branch": "ADown+C2fCIB+CGDF",
+    "files": {
+      "src/fabric_common/__init__.py": "377E28FB135FC25326B3B52DD53C1245D777A01932674EEC5FFFF0D47DE85050",
+      "src/fabric_common/config.py": "1D5B66EC239C87C36E0FF913422B3597EFC2758ED79B55927E7EF33A65D53B8C",
+      "src/fabric_common/dac_build.py": "A384559B3ECE60D5FD5EBDBD31FEC088C6A778B98E275664ED4F7383E8347151",
+      "src/fabric_common/dac_modules.py": "FA77288FB319F21BFCAADB9ADE3208088EF6FEEFF83C773FBABA5F7B2AAC80F0"
+    }
+  },
+  "paper_package": {
+    "revision": "fabric-paper-reimpl-v3-fd-dtm",
+    "models": ["FD-YOLO-reimpl", "DTM-YOLO-reimpl"],
+    "source_sha256": "DB2DAFAE4205AA978287E465EEC5486ABA901A28DA5EA5D4A7781B28BF1B45C2"
+  },
+  "framework_evidence": {
+    "canonical_final_notebooks": "8.4.226",
+    "historical_07_train_cgdf": "8.4.216",
+    "fd_dtm_notebook": "8.4.226",
+    "final_evaluation_notebook": "8.4.226"
+  },
+  "checkpoint_evidence": {
+    "local_checkpoint_count": 0,
+    "status": "UNRESOLVED_UNTIL_KAGGLE_OUTPUT_IS_ATTACHED",
+    "next_command": "python scripts/audit_checkpoints.py --root <kaggle-output>"
+  },
+  "excluded_alternative": {
+    "path": "DL2026/fabric_common_copy",
+    "version": "1.0.0",
+    "architecture": "AMDown+C2f-DMSA+CGDF",
+    "reason": "different architecture; not merged into canonical source"
+  }
+}
